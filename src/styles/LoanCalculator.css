@@ -6,7 +6,7 @@
 }
 
 
-/* ---------- Dono cards ka common style ---------- */
+
 
 .hero-input-card,
 .hero-result-card {
@@ -23,8 +23,7 @@
 /* ---------- Left card ---------- */
 
 .hero-input-card {
-  /* teeno fields card ki poori height mein barabar failte hain:
-     pehla field upar, aakhri field neeche, beech ka gap same */
+  
   justify-content: space-between;
   gap: 35px;
 }
@@ -129,7 +128,7 @@
   margin-bottom: 25px;
 }
 
-/* Donut chart center */
+
 
 .donut-center {
   width: 72%;
@@ -152,7 +151,7 @@
 }
 
 
-/* Teeno summary boxes ka size, padding aur font same */
+
 
 .hero-summary-row,
 .hero-total-row {
